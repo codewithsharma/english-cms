@@ -12,7 +12,13 @@
     "start": "strapi start",
     "strapi": "strapi",
     "upgrade": "npx @strapi/upgrade latest",
-    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+    "upgrade:dry": "npx @strapi/upgrade latest --dry",
+    "load:course1": "npx ts-node --transpile-only scripts/run-course1-load.ts",
+    "load:course1-fixes": "npx ts-node --transpile-only scripts/run-course1-fixes.ts",
+    "load:courses2-5": "npx ts-node --transpile-only scripts/run-courses2-5-load.ts",
+    "load:course4-5-fix": "npx ts-node --transpile-only scripts/run-course4-5-fix.ts",
+    "audit:prompts": "npx ts-node --transpile-only scripts/audit-content-prompts.ts",
+    "audit:curriculum": "npx ts-node --transpile-only scripts/audit-curriculum-spec.ts"
   },
   "dependencies": {
     "@strapi/plugin-cloud": "5.50.0",

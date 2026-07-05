@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_lesson_quiz_configs",
+  "info": {
+    "displayName": "QuizConfig",
+    "description": "Quiz game config; data is JSON to match Mongoose Schema.Types.Mixed"
+  },
+  "options": {},
+  "attributes": {
+    "gameType": {
+      "type": "enumeration",
+      "enum": [
+        "TranslatePhrase",
+        "TrueFalse",
+        "WordMatch",
+        "DragTheWord",
+        "SentenceScramble",
+        "OddOneOut"
+      ],
+      "required": true
+    },
+    "data": {
+      "type": "json",
+      "required": true
+    }
+  }
+}

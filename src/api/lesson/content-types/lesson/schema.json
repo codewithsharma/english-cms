@@ -1,0 +1,72 @@
+{
+  "kind": "collectionType",
+  "collectionName": "lessons",
+  "info": {
+    "singularName": "lesson",
+    "pluralName": "lessons",
+    "displayName": "Lesson",
+    "description": "Lesson content — maps to node-backend lesson model"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "lessonNumber": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "levelTier": {
+      "type": "string",
+      "required": true
+    },
+    "vocabulary": {
+      "type": "component",
+      "repeatable": true,
+      "component": "lesson.vocabulary"
+    },
+    "grammarPoint": {
+      "type": "string",
+      "required": true
+    },
+    "grammarExplanation": {
+      "type": "text",
+      "required": true
+    },
+    "exampleSentences": {
+      "type": "json",
+      "required": true
+    },
+    "speakingPrompt": {
+      "type": "text",
+      "required": true
+    },
+    "targetReferenceText": {
+      "type": "text",
+      "required": true
+    },
+    "passThresholdUI": {
+      "type": "integer",
+      "required": false
+    },
+    "quizConfig": {
+      "type": "component",
+      "repeatable": true,
+      "component": "lesson.quiz-config"
+    },
+    "topic": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::topic.topic",
+      "inversedBy": "lessons",
+      "required": true
+    },
+    "course": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::course.course",
+      "required": true
+    }
+  }
+}

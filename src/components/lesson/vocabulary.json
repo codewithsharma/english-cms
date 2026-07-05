@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_lesson_vocabularies",
+  "info": {
+    "displayName": "Vocabulary",
+    "description": "Lesson vocabulary entry (word, meaningLocal, exampleSentence)"
+  },
+  "options": {},
+  "attributes": {
+    "word": {
+      "type": "string",
+      "required": true
+    },
+    "meaningLocal": {
+      "type": "string",
+      "required": true
+    },
+    "exampleSentence": {
+      "type": "text",
+      "required": true
+    }
+  }
+}
